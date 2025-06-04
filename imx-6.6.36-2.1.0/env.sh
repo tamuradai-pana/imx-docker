@@ -5,7 +5,7 @@
 # Docker
 
 DOCKER_IMAGE_TAG="imx-yocto"
-DOCKER_WORKDIR="/opt/yocto"
+DOCKER_WORKDIR="${HOME}/Source/"
 
 # Yocto
 
@@ -13,9 +13,9 @@ IMX_RELEASE="imx-6.6.36-2.1.0"
 
 YOCTO_DIR="${DOCKER_WORKDIR}/${IMX_RELEASE}-build"
 
-MACHINE="imx8mpevk"
+MACHINE="imx8mm-lpddr4-evk"
 DISTRO="fsl-imx-xwayland"
-IMAGES="imx-image-core"
+IMAGES="core-image-minimal"
 
 REMOTE="https://github.com/nxp-imx/imx-manifest"
 BRANCH="imx-linux-scarthgap"

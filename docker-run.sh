@@ -13,13 +13,13 @@
 #   $ ./docker-run.sh
 #
 
+#    --privileged -v /dev/bus/usb:/dev/bus/usb \
 
 # source the common variables
-. ./env.sh
+. $(dirname "$0")/env.sh
 
 # run the docker image
 docker run -it --rm \
     --volume ${HOME}:${HOME} \
-    --privileged -v /dev/bus/usb:/dev/bus/usb \
     "${DOCKER_IMAGE_TAG}" \
     $1

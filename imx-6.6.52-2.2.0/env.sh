@@ -5,7 +5,7 @@
 # Docker
 
 DOCKER_IMAGE_TAG="imx-yocto"
-DOCKER_WORKDIR="/opt/yocto"
+DOCKER_WORKDIR="/home/tamura/Source"
 
 # Yocto
 
@@ -13,7 +13,7 @@ IMX_RELEASE="imx-6.6.52-2.2.0"
 
 YOCTO_DIR="${DOCKER_WORKDIR}/${IMX_RELEASE}-build"
 
-MACHINE="imx8mpevk"
+MACHINE="imx8mm-iotcon"
 DISTRO="fsl-imx-xwayland"
 IMAGES="imx-image-core"
 

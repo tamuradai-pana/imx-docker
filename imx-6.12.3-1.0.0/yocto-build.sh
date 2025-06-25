@@ -3,7 +3,7 @@
 
 # source the common variables
 
-. imx-6.12.3-1.0.0/env.sh
+. ./env.sh
 
 #
 
@@ -21,9 +21,9 @@ repo sync -j`nproc`
 
 # source the yocto env
 
-EULA=1 MACHINE="${MACHINE}" DISTRO="${DISTRO}" source imx-setup-release.sh -b build_${DISTRO}
+#EULA=1 MACHINE="${MACHINE}" DISTRO="${DISTRO}" source imx-setup-release.sh -b build_${DISTRO}
 
 # Build
 
-bitbake ${IMAGES}
+#bitbake ${IMAGES}
 

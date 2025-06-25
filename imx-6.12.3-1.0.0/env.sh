@@ -5,7 +5,7 @@
 # Docker
 
 DOCKER_IMAGE_TAG="imx-yocto"
-DOCKER_WORKDIR="/opt/yocto"
+DOCKER_WORKDIR="/home/tamura/Source"
 
 # Yocto
 

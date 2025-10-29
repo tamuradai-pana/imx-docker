@@ -20,6 +20,6 @@
 
 # run the docker image
 docker run -it --rm \
-    --volume ${HOME}:${HOME} \
+    --volume ${HOME}:${HOME}:z \
     "${DOCKER_IMAGE_TAG}" \
     $1
